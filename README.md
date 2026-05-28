@@ -1,46 +1,62 @@
-======================================
-  API REST — Gerenciamento de Tarefas
-======================================
+# 📋 API REST — Gerenciamento de Tarefas
 
-Aluna: Manuella Vieira Reginato
-RA: 2767120
+API REST desenvolvida com Node.js e Express para gerenciamento de tarefas.
 
---------------------------------------
-COMO EXECUTAR
---------------------------------------
+**Aluna:** Manuella Vieira Reginato  
+**RA:** 2767120
 
-1. npm install
-2. node app.js
-3. Acesse: http://localhost:3000
+---
 
---------------------------------------
-ROTAS
---------------------------------------
+## 🚀 Como executar
 
-GET    /tasks              → Lista todas as tarefas
-GET    /tasks?status=X     → Filtra por status
-GET    /tasks/:id          → Busca por ID
-POST   /tasks              → Cria tarefa
-PUT    /tasks/:id          → Atualiza tarefa
-PATCH  /tasks/:id          → Atualiza parcialmente
-DELETE /tasks/:id          → Remove tarefa
+```bash
+npm install
+node app.js
+```
 
---------------------------------------
-EXEMPLO DE BODY (POST/PUT)
---------------------------------------
+Acesse: `http://localhost:3000`
 
+---
+
+## 🛣️ Rotas
+
+| Método | Rota | Descrição |
+|--------|------|-----------|
+| GET | `/tasks` | Lista todas as tarefas |
+| GET | `/tasks?status=X` | Filtra por status |
+| GET | `/tasks/:id` | Busca por ID |
+| POST | `/tasks` | Cria uma tarefa |
+| PUT | `/tasks/:id` | Atualiza uma tarefa |
+| PATCH | `/tasks/:id` | Atualiza parcialmente |
+| DELETE | `/tasks/:id` | Remove uma tarefa |
+
+---
+
+## 📦 Exemplo de Body (POST/PUT)
+
+```json
 {
   "description": "Estudar APIs REST",
   "status": "pendente"
 }
+```
 
---------------------------------------
-STATUS CODES
---------------------------------------
+---
 
-200 - Sucesso
-201 - Criado
-204 - Deletado (sem conteúdo)
-400 - Requisição inválida
-404 - Não encontrado
-500 - Erro interno
+## 📡 Status Codes
+
+| Código | Significado |
+|--------|-------------|
+| 200 | Sucesso |
+| 201 | Criado |
+| 204 | Deletado (sem conteúdo) |
+| 400 | Requisição inválida |
+| 404 | Não encontrado |
+| 500 | Erro interno |
+
+---
+
+## 🛠️ Tecnologias
+
+- Node.js
+- Express
